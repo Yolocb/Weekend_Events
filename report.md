@@ -1,11 +1,11 @@
 # Weekend-Events — Scan-Report
 
-**Lauf:** 30.11.2026 16:53  
-**Zeitfenster:** 2026-11-30 bis 2026-12-13 (Wochenende bis 2026-12-06)
+**Lauf:** 07.12.2026 16:57  
+**Zeitfenster:** 2026-12-07 bis 2026-12-20 (Wochenende bis 2026-12-13)
 
 ## Ergebnis
-- **117 Events** auf der Seite (63 neu seit letztem Lauf)
-- **260 Treffer** in der Prüfliste (review.json)
+- **109 Events** auf der Seite (60 neu seit letztem Lauf)
+- **244 Treffer** in der Prüfliste (review.json)
 - **Wetter:** geladen (Open-Meteo)
 
 ## Rohtreffer pro Quelle
@@ -13,82 +13,79 @@
 | Quelle | Typ | Rohtreffer |
 |---|---|---|
 | Stadt Heidelberg — Veranstaltungskalender | ical | 2000 |
-| Stadt Sinsheim — Veranstaltungskalender | html | 35 |
+| Stadt Sinsheim — Veranstaltungskalender | html | 27 |
 | Im Süden ganz oben (Tourismus Rhein-Neckar / deinefreizeit) | html | 34 |
-| Stadt Wiesloch — Veranstaltungskalender | ical | 44 |
-| Rhein-Neckar-Kreis — Veranstaltungskalender | html | 27 |
+| Stadt Wiesloch — Veranstaltungskalender | ical | 37 |
+| Rhein-Neckar-Kreis — Veranstaltungskalender | html | 22 |
 | Stadt Neckargemünd — Veranstaltungen | html | 20 |
 | Stadt Waibstadt — Veranstaltungen | html | 24 |
-| Stadt Eppingen — Veranstaltungskalender | html | 5 |
+| Stadt Eppingen — Veranstaltungskalender | html | 2 |
 | Stadt Mosbach — Veranstaltungskalender | html | 24 |
-| Stadt Schwetzingen — Veranstaltungskalender | html | 16 |
-| Gemeinde Angelbachtal — Veranstaltungen | html | 71 |
-| Stadt Östringen — Veranstaltungskalender | html | 16 |
+| Stadt Schwetzingen — Veranstaltungskalender | html | 15 |
+| Gemeinde Angelbachtal — Veranstaltungen | html | 80 |
+| Stadt Östringen — Veranstaltungskalender | html | 14 |
 
 ## Neue Events diese Woche
-- 2026-11-30 — Andreasmarkt in Richen (Eppingen)
-- 2026-12-02 — Wochenmarkt (Sinsheim)
-- 2026-12-04 — Flammenforscher – Werde zum Feuerwehr-Profi! (Zukunftslabor MINT, Forum 5)
-- 2026-12-04 — Sonderausstellung: Das reinste Kinderspiel! Wie das Spielen uns verbindet – von der Antike bis zur Gegenwart (Sinsheim)
-- 2026-12-04 — Tastenfestival der Städtischen Musikschule (Sinsheim)
-- 2026-12-04 — Am Freitag, 04.12.2026 findet um 19.00 Uhr im Vorspielsaal der Musikschule das Tastenfestival 2026 statt. Klavierschüler (Sinsheim)
-- 2026-12-04 — alla-hopp! Sinsheim bleibt fit! (Sinsheim)
-- 2026-12-04 — Icon E-Mail schreiben (Sinsheim)
-- 2026-12-04 — AQUA LUMINA – Licht. Kunst. Erleben. (Sinsheim)
-- 2026-12-04 — Vernissage: Sonderausstellung "Das reinste Kinderspiel!" (Sinsheim)
-- 2026-12-05 — Winter-Kinder-Wasserspaß (Heidelberg)
-- 2026-12-05 — Sa , 05.12.2026 , 16:00 Uhr (Neckargemünd)
-- 2026-12-06 — So , 06.12.2026 , 16:00 (Neckargemünd)
-- 2026-12-07 — Mo , 07.12.2026 , 16:00 - 19:00 (Neckargemünd)
-- 2026-12-07 — Kindertheater - Ein Mond für Amelie (Schwetzingen)
-- 2026-12-07 — KÖRPERWELTEN | Heidelberg | Tagesticket (Heidelberg)
-- 2026-12-08 — Lara Rüter - Affenliebe (Heidelberg)
-- 2026-12-08 — KÖRPERWELTEN | Heidelberg | Tagesticket (Heidelberg)
-- 2026-12-08 — Happy Birthdays (Heidelberg)
-- 2026-12-09 — Beschreibung (Rhein-Neckar-Kreis)
-- 2026-12-09 — Mittwoch, 09.12.2026 | 15:00 Uhr Weihnachtliche Familienlesung in der Bibliothek (Waibstadt)
-- 2026-12-09 — Weihnachtsbasteln - Für Kinder von 5 bis 7 Jahre (Schwetzingen)
-- 2026-12-09 — Weihnachtsbasteln - Für Kinder von 8 bis 10 Jahre (Schwetzingen)
-- 2026-12-09 — Deutsch-spanische Geschichtenzeit: Die Weihnachtsgeschichte / Historia de la Navidad (Heidelberg)
-- 2026-12-09 — KÖRPERWELTEN | Heidelberg | Tagesticket (Heidelberg)
-- 2026-12-09 — Happy Birthdays (Heidelberg)
-- 2026-12-10 — Familien-LESEZEIT – Lisa Förster und Simon Mazouri lesen „Pünktchen und Anton” von Erich Kästner (Heidelberg)
-- 2026-12-10 — ComputerSpielSchule im BibLab: X-mas Spezial (Heidelberg)
-- 2026-12-10 — Kamishibai - Japanisches Erzähltheater (Schwetzingen)
-- 2026-12-10 — Escape Games (Heidelberg)
-- 2026-12-10 — Katie Kitamura - The Lives We Imagine (Heidelberg)
-- 2026-12-10 — KÖRPERWELTEN | Heidelberg | Tagesticket (Heidelberg)
-- 2026-12-10 — Happy Birthdays (Heidelberg)
-- 2026-12-10 — Comedy Dinner Heidelberg - Kein Krimi - nur Jokes! (Heidelberg)
-- 2026-12-10 — Klima verstehen. Zukunft gestalten. Vortragsreihe (Wiesloch)
-- 2026-12-11 — Wasserforscher – Tauche ein in die Welt des Wassers! (Zukunftslabor MINT, Forum 5)
-- 2026-12-11 — Die Schildkrötenweihnacht (Heidelberg)
-- 2026-12-11 — Nachhaltiges Weihnachtsbasteln (Heidelberg)
-- 2026-12-11 — Weltjahresbestzeit - Geschichten und Musik von und mit dem Duo "2Flügel" (Heidelberg)
-- 2026-12-11 — KÖRPERWELTEN | Heidelberg | Tagesticket (Heidelberg)
-- 2026-12-11 — Happy Birthdays (Heidelberg)
-- 2026-12-11 — A Tribute to Simon & Garfunkel – Duo Graceland (Heidelberg)
-- 2026-12-11 — Adventskonzert - Heidelberg (Heidelberg)
-- 2026-12-11 — Weihnachtsmarkt in Frauenweiler (siehe Beschreibung, Ort: siehe Beschreibung)
-- 2026-12-12 — Sa , 12.12.2026 , 8–13 Uhr (Neckargemünd)
-- 2026-12-12 — Der Teufel mit den drei goldenen Haaren- Erzähltheater / Märchen (Heidelberg)
-- 2026-12-12 — Der Teufel mit den drei goldenen Haaren - Erzähltheater / Märchen (Heidelberg)
-- 2026-12-12 — KÖRPERWELTEN | Heidelberg | Tagesticket (Heidelberg)
-- 2026-12-12 — Sa , 12.12.2026 , 14–22 Uhr (Neckargemünd)
-- 2026-12-12 — Neon Nights Kids (Heidelberg)
-- 2026-12-12 — Happy Birthdays (Heidelberg)
-- 2026-12-12 — Johann Sebastian Bach, Weihnachtsoratorium - Kantaten I – III und VI (Heidelberg)
-- 2026-12-12 — Weststadt Weihnachtsmarkt (Heidelberg)
-- 2026-12-12 — Veganer Weihnachtsmarkt (Heidelberg)
-- 2026-12-12 — Christmas Carols (Heidelberg)
-- 2026-12-13 — Magic Kids Show im Frauenbad Heidelberg (Adventspecial) (Heidelberg)
-- 2026-12-13 — Die Schildkrötenweihnacht (Heidelberg)
-- 2026-12-13 — Der gestiefelte Kater 2 - Rettet das Königreich! (Wiesloch)
-- 2026-12-13 — Konzert - Das Weihnachtsoratorium für Kinder (Stiftskirche)
-- 2026-12-13 — KÖRPERWELTEN | Heidelberg | Tagesticket (Heidelberg)
-- 2026-12-13 — Kids Magic Show Frauenbad Heidelberg (Heidelberg)
-- 2026-12-13 — Happy Birthdays (Heidelberg)
-- 2026-12-13 — Música de Navidad. Lateinamerikanische Weihnachtsmusik (Heidelberg)
+- 2026-12-07 — Leseworkshop für alte Handschriften (Sinsheim)
+- 2026-12-07 — Fairer Weihnachtszauber vor’m Welthaus: Türchen Nr. 7 des Lebendigen Adventskalenders Heidelberg-Weststadt (Heidelberg)
+- 2026-12-08 — Umweltfreundlich mobil in Heidelberg – Beratung des ZUMobil (Heidelberg)
+- 2026-12-09 — Spieleabend in der Stadtbibliothek (Sinsheim)
+- 2026-12-09 — Die Leseminis in der Stadtbibliothek (Sinsheim)
+- 2026-12-09 — Wochenmarkt (Sinsheim)
+- 2026-12-09 — IdeenLunch Finale 2026 im Dezember: Die Kraft von Partnerschaften (Heidelberg)
+- 2026-12-10 — ESCAPE DINNER | Knack den Geschmack - Rätselspaß statt Krimi-Dinner - Escape-Room trifft Dinnershow (Heidelberg)
+- 2026-12-11 — Sinsheim bleibt fit! (Sinsheim)
+- 2026-12-11 — Icon E-Mail schreiben (Sinsheim)
+- 2026-12-11 — 18. Frauenweiler Weihnachtsmarkt (Wiesloch)
+- 2026-12-13 — Fairer Brunch | Schoko-Edition: Tellerweises Fairgnügen (Heidelberg)
+- 2026-12-13 — So , 13.12.2026 , 11–22 Uhr (Neckargemünd)
+- 2026-12-13 — So , 13.12.2026 , 18:00 (Neckargemünd)
+- 2026-12-14 — Mo , 14.12.2026 , 16:00 - 19:00 (Neckargemünd)
+- 2026-12-14 — KÖRPERWELTEN | Heidelberg | Tagesticket (Heidelberg)
+- 2026-12-14 — König Ubu (Heidelberg)
+- 2026-12-15 — „Auch Engel dürfen zornig sein“ Mitmach-Lesung für Pädagogen, Eltern und Kinder (Heidelberg)
+- 2026-12-15 — Deutsch-portugiesische Geschichtenzeit: Weihnachten / Natal (Heidelberg)
+- 2026-12-15 — KÖRPERWELTEN | Heidelberg | Tagesticket (Heidelberg)
+- 2026-12-15 — Happy Birthdays (Heidelberg)
+- 2026-12-15 — Magic Dinner mit Marco Miele (Heidelberg)
+- 2026-12-15 — Workshop: Oriental Drums (Heidelberg)
+- 2026-12-15 — König Ubu (Heidelberg)
+- 2026-12-16 — KÖRPERWELTEN | Heidelberg | Tagesticket (Heidelberg)
+- 2026-12-16 — Happy Birthdays (Heidelberg)
+- 2026-12-16 — König Ubu (Heidelberg)
+- 2026-12-16 — Festivo - 3. Philharmonisches Konzert (Heidelberg)
+- 2026-12-17 — Umweltfreundlich mobil in Heidelberg – Beratung des ZUMobil (Heidelberg)
+- 2026-12-17 — Leseland mit Vorlesepate Peter Lemke (Schwetzingen)
+- 2026-12-17 — KÖRPERWELTEN | Heidelberg | Tagesticket (Heidelberg)
+- 2026-12-17 — Happy Birthdays (Heidelberg)
+- 2026-12-17 — Woza Nawe - Afrikachor, Lesedi Show Choir Kids aus Heidelberg/Südafrika (Bürgerzentrum, Am Karlstor 1)
+- 2026-12-17 — Criminal Dinner (Heidelberg)
+- 2026-12-17 — Faszination Astronomie: Interstellare Objekte (Heidelberg)
+- 2026-12-17 — König Ubu (Heidelberg)
+- 2026-12-17 — Festivo - 3. Philharmonisches Konzert (Heidelberg)
+- 2026-12-18 — 12. Literaturherbst Heidelberg: WINTER-WEIHNACHTSSPECIAL - Live-Hörspiel. Ein literarisch-musikalischer Romantik-Abend (Heidelberg)
+- 2026-12-18 — Heidelberger Weihnachtszirkus (Heidelberg)
+- 2026-12-18 — Bilderbuchzeit: Zuhause ist ein Gefühl (Heidelberg)
+- 2026-12-18 — KÖRPERWELTEN | Heidelberg | Tagesticket (Heidelberg)
+- 2026-12-18 — Happy Birthdays (Heidelberg)
+- 2026-12-18 — Repertoire-Workshop (Heidelberg)
+- 2026-12-18 — Trauertreff der Hospizgemeinschaft Schwetzingen (Schwetzingen)
+- 2026-12-19 — Ukrainian Christmas Hub „SVITLO – Licht teilen“ (Heidelberg)
+- 2026-12-19 — Kasper und die Weihnachtsblume (Heidelberg)
+- 2026-12-19 — Der Räuber Hotzenplotz (6+) (Rudolf-Wild-Halle Kulturzentrum , Schulstrasse 6, 69214 Eppelheim)
+- 2026-12-19 — DER NUSSKNACKER (Heidelberg)
+- 2026-12-19 — KÖRPERWELTEN | Heidelberg | Tagesticket (Heidelberg)
+- 2026-12-19 — Happy Birthdays (Heidelberg)
+- 2026-12-19 — Heidelberger Weihnachtszirkus - FAMILENTAGE (Heidelberg)
+- 2026-12-19 — Heidelberger Weihnachtszirkus (Heidelberg)
+- 2026-12-20 — Magic Kids Show im Frauenbad Heidelberg (Adventspecial) (Heidelberg)
+- 2026-12-20 — Die andere Weihnachtsgeschichte (Heidelberg)
+- 2026-12-20 — KÖRPERWELTEN | Heidelberg | Tagesticket (Heidelberg)
+- 2026-12-20 — Kids Magic Show Frauenbad Heidelberg (Heidelberg)
+- 2026-12-20 — Happy Birthdays (Heidelberg)
+- 2026-12-20 — Heidelberger Weihnachtszirkus (Heidelberg)
+- 2026-12-20 — Gruseldinner - Theater mit Dinner (Heidelberg)
+- 2026-12-20 — Adventsliedersingen mit dem Posaunenchor (Heidelberg)
 
 ---
 *Automatisch erzeugt vom Scan-Lauf. Angaben ohne Gewähr.*
